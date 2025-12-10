@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Recommender</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+<div class="container">
+
+    <h1>🎬 Movie Recommendation System</h1>
+
+    <form method="POST" class="search-box">
+        <input type="text" name="movie" placeholder="Enter a movie..." required>
+        <button type="submit">Search</button>
+    </form>
+
+    <h2>Recommended Movies</h2>
+
+    <div class="movie-grid">
+        {% for m in movies %}
+            <div class="movie-card">
+                {% if m.poster %}
+                    <img src="{{ m.poster }}" alt="{{ m.title }}">
+                {% else %}
+                    <img src="/static/no-poster.png" alt="No Poster">
+                {% endif %}
+                <p>{{ m.title }}</p>
+            </div>
+        {% endfor %}
+    </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+body {
+    font-family: Poppins, sans-serif;
+    background: #111;
+    color: #fff;
+    margin: 0;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 38px;
+    color: #f5c518;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 35px;
+}
+
+input {
+    width: 50%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 20px;
+    margin-left: 10px;
+    background-color: #f5c518;
+    color: #111;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #ffe066;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 25px;
+}
+
+.movie-card {
+    background: #222;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform .3s;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.movie-card:hover {
+    transform: scale(1.08);
+    background: #333;
+}
+
+.movie-card p {
+    margin-top: 10px;
+    color: #f5c518;
+    font-weight: bold;
+}
